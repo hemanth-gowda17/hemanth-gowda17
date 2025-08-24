@@ -5,7 +5,7 @@
 - 🌱 Learning: **Node.js, React, Tailwind CSS**  
 - 👯 Open to collaborate on **Full Stack Projects, Open Source**  
 - 💬 Ask me about **Java, Python, DSA, SQL**  
-- 📫 Reach me at **yourmail@gmail.com**  
+- 📫 Reach me at **hemanthleo17@gmail.com**  
 - 📄 [My Resume](your-resume-link)  
 
 ---
